@@ -8,7 +8,8 @@ to Algorithms) to sort elements from largest to smallest.
 def insertion_sort_decreasing(arr):
     """
     Sorts an array 'arr' in monotonically decreasing order (Z to A, or largest to smallest).
-
+    Time Complexity: O(n^2) (Worst and Average Case)
+    Space Complexity: O(1) (In-place sort)
     Parameters:
     arr (list): The list of comparable elements to be sorted.
 
